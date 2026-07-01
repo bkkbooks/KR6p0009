@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6p0009/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀無量壽經扶新論
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X22/X22n0410.xml
+    old_id: X22n0410
+hash: sha256:9b44ea5993cfeb4992a492be6cd7089598e4df8c331a8bb85a425cdcd8a1df95

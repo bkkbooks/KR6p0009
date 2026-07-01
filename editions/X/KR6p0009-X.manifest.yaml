@@ -1,0 +1,68 @@
+canonical_identifier: bkk:krp/KR6p0009/X/v1
+canonical_location: https://kanripo.org/bkk/KR6p0009/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀無量壽經扶新論
+  identifiers:
+    krp: KR6p0009
+    cbeta: X22n0410
+    cbeta_old_id: X22n0410
+    authorityid: CA0001224
+    json_key: X0410
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X22/X22n0410.xml
+    old_id: X22n0410
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0009_000-X.yaml, hash: 'sha256:9b44ea5993cfeb4992a492be6cd7089598e4df8c331a8bb85a425cdcd8a1df95'}
+  - {seq: 1, filename: KR6p0009_001-X.yaml, hash: 'sha256:ace517caf52ecdba54dc21d9fba6e7452e67a92959f1738e94760e325e854f35'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0009_000-X.markers.yaml, hash: 'sha256:3f3fc1ad9f6a45c19fe7e1c35806e10ef20b0e385b3a5abd01c7dccc2c93b4d2'}
+  - {seq: 1, role: markers, filename: assets/KR6p0009_001-X.markers.yaml, hash: 'sha256:4f023a144df7a027320c5407cea6c37891f5ccee6b580827f099e3a348f6e0ca'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0009_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 11648
+  label: 觀經扶新論并序
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0009_X_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0009_X_001-mulu-2
+    span:
+    - body
+    - 415
+    - 415
+  label: 觀經扶新論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0009_X_001-mulu-3
+    span:
+    - body
+    - 11538
+    - 11538
+  label: No. 410-A
+  type: mulu
+  level: 1
+hash: sha256:5c593c820f974ba5262329099d39b99a3e2f0e870e7c7b169b9c5f0da2e89003
