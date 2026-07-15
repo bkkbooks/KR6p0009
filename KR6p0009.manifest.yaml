@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6p0009/v1
 canonical_location: https://kanripo.org/bkk/KR6p0009/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 觀無量壽經扶新論
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6p0009_000.yaml, hash: 'sha256:9b44ea5993cfeb4992a492be6cd7089598e4df8c331a8bb85a425cdcd8a1df95'}
-  - {seq: 1, filename: KR6p0009_001.yaml, hash: 'sha256:ace517caf52ecdba54dc21d9fba6e7452e67a92959f1738e94760e325e854f35'}
+  - {seq: 1, filename: KR6p0009_001.yaml, hash: 'sha256:1b4981c230747685d41bc295504961870c0e79467f5fbf39294aa76c29455778'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6p0009_000.markers.yaml, hash: 'sha256:4cd95ae50be5a0344b6ee878b0173f0fc5152d611310a9b49d2954036ff5b093'}
-  - {seq: 1, role: markers, filename: assets/KR6p0009_001.markers.yaml, hash: 'sha256:1949bbbf59761c4d704547e2e22251f65101c845ef900d7bac85dcd8862c69fa'}
+  - {seq: 1, role: markers, filename: assets/KR6p0009_001.markers.yaml, hash: 'sha256:3418a72f4afb5b55a7f7fb15082c99fe16bc8dfd835ec7775e6df4a285ff0389'}
 table_of_contents:
 - ref:
     seq: 1
@@ -67,4 +67,7 @@ table_of_contents:
   label: No. 410-A
   type: mulu
   level: 1
-hash: sha256:24f3b693215f5090cf17d43ef2e0e0d33aa522a7be007ba696302cb3d019d1da
+hash: sha256:3760be9b9cb21efae99ba3c5caaa1e6b51986edb12ed9a2601ca2cd3c4327fd5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
